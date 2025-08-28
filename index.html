@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | E-commerce product page</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/main.js" defer></script>
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  </head>
+  <body>
+    <header>
+      <button class="menu-btn">
+        <img src="./images/icon-menu.svg" alt="Menu" />
+      </button>
+      <div class="icon">
+        <a href="#"><img src="./images/logo.svg" alt="" /></a>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="collections">Collections</a></li>
+          <li><a href="men">Men</a></li>
+          <li><a href="women">Women</a></li>
+          <li><a href="about">About</a></li>
+          <li><a href="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="right-section">
+        <span class="cart"><img src="./images/icon-cart.svg" alt="" /></span>
+        <span class="profile"
+          ><img src="./images/image-avatar.png" alt=""
+        /></span>
+      </div>
+
+      <div class="cart-modal">
+        <div class="cart-modal-header">
+          <h4>Cart</h4>
+        </div>
+        <div class="cart-modal-body">
+          <p>Your cart is empty.</p>
+          <button class="checkout-btn">Checkout</button>
+        </div>
+      </div>
+
+      <!--
+      <div class="cart-modal">
+        <div class="cart-modal-header">
+          <h4>Cart</h4>
+        </div>
+        <div class="cart-modal-body">
+          <ul class="cart-items-list">
+            <li class="cart-item">
+              <div class="cart-item-thumbnail">
+                <img
+                  src="./images/image-product-1-thumbnail.jpg"
+                  alt="Sneakers"
+                />
+              </div>
+              <div class="cart-item-details">
+                <p class="product-name">Fall Limited Edition Sneakers</p>
+                <div class="cart-item-pricing">
+                  <span class="item-price">$125.00</span> x
+                  <span class="item-amount"> 3</span>
+                  <span class="item-total-price">$375.00</span>
+                </div>
+              </div>
+              <button class="cart-delete-btn">
+                <img src="./images/icon-delete.svg" alt="Remove item" />
+              </button>
+            </li>
+          </ul>
+          <button class="checkout-btn">Checkout</button>
+        </div>
+      </div>
+    --></header>
+
+    <main>
+      <div class="img-sections">
+        <div class="main-img">
+          <button class="prev-btn">
+            <img src="./images/icon-previous.svg" alt="previous" />
+          </button>
+          <button class="next-btn">
+            <img src="./images/icon-next.svg" alt="next" />
+          </button>
+          <img src="./images/image-product-1.jpg" alt="" />
+        </div>
+        <div class="side-imgs">
+          <img src="./images/image-product-1-thumbnail.jpg" alt="" />
+          <img src="./images/image-product-2-thumbnail.jpg" alt="" />
+          <img src="./images/image-product-3-thumbnail.jpg" alt="" />
+          <img src="./images/image-product-4-thumbnail.jpg" alt="" />
+        </div>
+      </div>
+
+      <div class="products-intro">
+        <div class="company-name">Sneaker Company</div>
+        <div class="product-title"><h1>Fall Limited Edition Sneakers</h1></div>
+        <div class="product-intro">
+          These low-profile sneakers are your perfect casual wear companion.
+          Featuring a durable rubber outer sole, they’ll withstand everything
+          the weather can offer.
+        </div>
+        <div class="price-secion">
+          <span class="price">$125.00</span>
+          <span class="discount">50%</span>
+          <span class="original-price">$250.00</span>
+        </div>
+
+        <div class="product-amount-section">
+          <span class="amount-section">
+            <button class="cart-down-btn">
+              <img src="./images/icon-minus.svg" alt="" />
+            </button>
+            <span class="amount">0</span>
+            <button class="cart-up-btn">
+              <img src="./images/icon-plus.svg" alt="" />
+            </button>
+          </span>
+          <span class="add-cart"
+            ><img src="./images/icon-cart.svg" alt="" />
+            <button class="add-cart-btn">Add to cart</button></span
+          >
+        </div>
+      </div>
+
+      <div class="modal" id="myModal">
+        <div class="modal-content">
+          <span class="modal-close-button">
+            <img src="./images/icon-close.svg" alt="Close" />
+          </span>
+
+          <div class="modal-img-sections">
+            <!-- Main Image -->
+            <div class="modal-main-img">
+              <img src="./images/image-product-1.jpg" alt="main product" />
+              <button class="modal-prev-btn">
+                <img src="./images/icon-previous.svg" alt="previous" />
+              </button>
+              <button class="modal-next-btn">
+                <img src="./images/icon-next.svg" alt="next" />
+              </button>
+            </div>
+
+            <!-- Thumbnails -->
+            <div class="modal-side-imgs">
+              <img
+                src="./images/image-product-1-thumbnail.jpg"
+                alt="thumbnail 1"
+              />
+              <img
+                src="./images/image-product-2-thumbnail.jpg"
+                alt="thumbnail 2"
+              />
+              <img
+                src="./images/image-product-3-thumbnail.jpg"
+                alt="thumbnail 3"
+              />
+              <img
+                src="./images/image-product-4-thumbnail.jpg"
+                alt="thumbnail 4"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Dueon Han</a>.
+    </div>
+
+    <div class="mobile-menu">
+      <span class="mobile-menu-close-button">
+        <img src="./images/icon-close.svg" alt="Close" />
+      </span>
+      <ul>
+        <li><a href="collections">Collections</a></li>
+        <li><a href="men">Men</a></li>
+        <li><a href="women">Women</a></li>
+        <li><a href="about">About</a></li>
+        <li><a href="contact">Contact</a></li>
+      </ul>
+    </div>
+  </body>
+</html>
